@@ -1,5 +1,8 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TravelExperienceAI.Api", "TravelExperienceAI.Api\TravelExperienceAI.Api.csproj", "{FE3769E5-0785-4ABA-AFBE-CE340D2CEE21}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TravelExperienceAI.Service", "TravelExperienceAI.Service\TravelExperienceAI.Service.csproj", "{15B7E4AD-C383-4707-A389-613DB17536E0}"
@@ -18,5 +21,8 @@ Global
 		{15B7E4AD-C383-4707-A389-613DB17536E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{15B7E4AD-C383-4707-A389-613DB17536E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{15B7E4AD-C383-4707-A389-613DB17536E0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
 	EndGlobalSection
 EndGlobal

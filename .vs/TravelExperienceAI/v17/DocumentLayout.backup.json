@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mike\\source\\repos\\TravelExperienceAI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{15B7E4AD-C383-4707-A389-613DB17536E0}|TravelExperienceAI.Service\\TravelExperienceAI.Service.csproj|c:\\users\\mike\\source\\repos\\travelexperienceai\\travelexperienceai.service\\services\\fakeaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B7E4AD-C383-4707-A389-613DB17536E0}|TravelExperienceAI.Service\\TravelExperienceAI.Service.csproj|solutionrelative:travelexperienceai.service\\services\\fakeaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B7E4AD-C383-4707-A389-613DB17536E0}|TravelExperienceAI.Service\\TravelExperienceAI.Service.csproj|c:\\users\\mike\\source\\repos\\travelexperienceai\\travelexperienceai.service\\entities\\activity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B7E4AD-C383-4707-A389-613DB17536E0}|TravelExperienceAI.Service\\TravelExperienceAI.Service.csproj|solutionrelative:travelexperienceai.service\\entities\\activity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B7E4AD-C383-4707-A389-613DB17536E0}|TravelExperienceAI.Service\\TravelExperienceAI.Service.csproj|c:\\users\\mike\\source\\repos\\travelexperienceai\\travelexperienceai.service\\entities\\destination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B7E4AD-C383-4707-A389-613DB17536E0}|TravelExperienceAI.Service\\TravelExperienceAI.Service.csproj|solutionrelative:travelexperienceai.service\\entities\\destination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3769E5-0785-4ABA-AFBE-CE340D2CEE21}|TravelExperienceAI.Api\\TravelExperienceAI.Api.csproj|c:\\users\\mike\\source\\repos\\travelexperienceai\\travelexperienceai.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE3769E5-0785-4ABA-AFBE-CE340D2CEE21}|TravelExperienceAI.Api\\TravelExperienceAI.Api.csproj|solutionrelative:travelexperienceai.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Activity.cs",
+              "DocumentMoniker": "C:\\Users\\Mike\\source\\repos\\TravelExperienceAI\\TravelExperienceAI.Service\\Entities\\Activity.cs",
+              "RelativeDocumentMoniker": "TravelExperienceAI.Service\\Entities\\Activity.cs",
+              "ToolTip": "C:\\Users\\Mike\\source\\repos\\TravelExperienceAI\\TravelExperienceAI.Service\\Entities\\Activity.cs",
+              "RelativeToolTip": "TravelExperienceAI.Service\\Entities\\Activity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T13:45:20.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Destination.cs",
+              "DocumentMoniker": "C:\\Users\\Mike\\source\\repos\\TravelExperienceAI\\TravelExperienceAI.Service\\Entities\\Destination.cs",
+              "RelativeDocumentMoniker": "TravelExperienceAI.Service\\Entities\\Destination.cs",
+              "ToolTip": "C:\\Users\\Mike\\source\\repos\\TravelExperienceAI\\TravelExperienceAI.Service\\Entities\\Destination.cs",
+              "RelativeToolTip": "TravelExperienceAI.Service\\Entities\\Destination.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T13:45:16.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Mike\\source\\repos\\TravelExperienceAI\\TravelExperienceAI.Api\\Program.cs",
+              "RelativeDocumentMoniker": "TravelExperienceAI.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Mike\\source\\repos\\TravelExperienceAI\\TravelExperienceAI.Api\\Program.cs",
+              "RelativeToolTip": "TravelExperienceAI.Api\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T13:15:47.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FakeAIService.cs",
+              "DocumentMoniker": "C:\\Users\\Mike\\source\\repos\\TravelExperienceAI\\TravelExperienceAI.Service\\Services\\FakeAIService.cs",
+              "RelativeDocumentMoniker": "TravelExperienceAI.Service\\Services\\FakeAIService.cs",
+              "ToolTip": "C:\\Users\\Mike\\source\\repos\\TravelExperienceAI\\TravelExperienceAI.Service\\Services\\FakeAIService.cs*",
+              "RelativeToolTip": "TravelExperienceAI.Service\\Services\\FakeAIService.cs*",
+              "ViewState": "AgIAACMAAAAAAAAAAAAwwAEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T13:06:30.847Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
